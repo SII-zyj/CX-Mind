@@ -9,7 +9,7 @@
   <br>
 
   <a href="[https://arxiv.org/abs/2505.14362](https://arxiv.org/abs/2508.03733)">
-    <img src="https://img.shields.io/badge/ArXiv-CX-Mind-brown?logo=arxiv" alt="Paper">
+    <img src="https://img.shields.io/badge/ArXiv-CX\-Mind-brown?logo=arxiv" alt="Paper">
   </a>
   <a href="https://huggingface.co/datasets/ChenShawn/DeepEyes-Datasets-47k">
     <img src="https://img.shields.io/badge/🤗 huggingface-Dataset-blue" alt="dataset">
