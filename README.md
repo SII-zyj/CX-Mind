@@ -8,7 +8,7 @@ CX-Mind: A Pioneering Multimodal Large Language Model for  Interleaved Reasoning
 
 
 <div align="center">
-  <img src="CX-Mind.png" alt="logo" height="100">
+  <img src="logo.png" alt="logo" height="100">
   <h1 style="font-size: 32px; font-weight: bold;"> DeepEyes: Incentivizing “Thinking with Images” via Reinforcement Learning </h1>
 
   <br>
