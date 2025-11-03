@@ -1,21 +1,18 @@
-<div style="display: flex; align-items: center; justify-content: center; gap: 20px; text-align: left;">
-  <img src="logo.png" alt="logo" height="100">
+<h1 style="font-size:32px; font-weight:700; line-height:1.25; margin:0;">
+  <img src="logo.png" alt="CX-Mind logo"
+       style="height:36px; vertical-align:middle; margin-right:8px;">
+  CX-Mind: A Pioneering Multimodal Large Language Model for Interleaved Reasoning in Chest X-ray via Curriculum-Guided Reinforcement Learning
+</h1>
 
-  <div>
-    <h1 style="font-size: 28px; font-weight: bold; margin: 0;">
-      CX-Mind: A Pioneering Multimodal Large Language Model for Interleaved Reasoning in Chest X-ray via Curriculum-Guided Reinforcement Learning
-    </h1>
+<br>
 
-    <br>
+<a href="https://arxiv.org/abs/2508.03733">
+  <img src="https://img.shields.io/badge/ArXiv-CXMind-brown?logo=arxiv" alt="Paper">
+</a>
+<a href="https://huggingface.co/SII-JasperLi77/CX-Mind">
+  <img src="https://img.shields.io/badge/🤗 huggingface-Model-purple" alt="checkpoint">
+</a>
 
-    <a href="https://arxiv.org/abs/2508.03733">
-      <img src="https://img.shields.io/badge/ArXiv-CXMind-brown?logo=arxiv" alt="Paper">
-    </a>
-    <a href="https://huggingface.co/SII-JasperLi77/CX-Mind">
-      <img src="https://img.shields.io/badge/🤗 huggingface-Model-purple" alt="checkpoint">
-    </a>
-  </div>
-</div>
 
 ---
 
