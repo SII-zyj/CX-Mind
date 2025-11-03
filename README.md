@@ -1,6 +1,6 @@
 <h1 style="font-size:32px; font-weight:700; line-height:1.25; margin:0;">
   <img src="logo.png" alt="CX-Mind logo"
-       style="height:36px; vertical-align:middle; margin-right:8px;">
+       style="height:48px; vertical-align:middle; margin-right:10px;">
   CX-Mind: A Pioneering Multimodal Large Language Model for Interleaved Reasoning in Chest X-ray via Curriculum-Guided Reinforcement Learning
 </h1>
 
