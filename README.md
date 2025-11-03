@@ -9,7 +9,7 @@ CX-Mind: A Pioneering Multimodal Large Language Model for  Interleaved Reasoning
 
 <div align="center">
   <img src="logo.png" alt="logo" height="100">
-  <h1 style="font-size: 32px; font-weight: bold;"> DeepEyes: Incentivizing “Thinking with Images” via Reinforcement Learning </h1>
+  <h1 style="font-size: 32px; font-weight: bold;"> CX-Mind: A Pioneering Multimodal Large Language Model for Interleaved Reasoning in Chest X-ray via Curriculum-Guided Reinforcement Learning </h1>
 
   <br>
 
@@ -29,7 +29,7 @@ CX-Mind: A Pioneering Multimodal Large Language Model for  Interleaved Reasoning
 
 *\* Logo inspired by oracle bone character "eye".*
 
-## DeepEyes
+## CX-Mind
 Quote from [https://openai.com/index/thinking-with-images/](https://openai.com/index/thinking-with-images/)
 > They don’t just see an image, they can integrate visual information directly into the reasoning chain.
 
