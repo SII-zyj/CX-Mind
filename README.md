@@ -11,10 +11,10 @@
   <a href="[https://arxiv.org/abs/2505.14362](https://arxiv.org/abs/2508.03733)">
     <img src="https://img.shields.io/badge/ArXiv-CXMind-brown?logo=arxiv" alt="Paper">
   </a>
-  <a href="https://huggingface.co/datasets/ChenShawn/DeepEyes-Datasets-47k">
+  <a href="https://huggingface.co/datasets">
     <img src="https://img.shields.io/badge/🤗 huggingface-Dataset-blue" alt="dataset">
   </a>
-  <a href="https://huggingface.co/ChenShawn/DeepEyes-7B">
+  <a href="https://huggingface.co/SII-JasperLi77/CX-Mind">
     <img src="https://img.shields.io/badge/🤗 huggingface-Model-purple" alt="checkpoint">
   </a>
   <a href="https://visual-agent.github.io/">
