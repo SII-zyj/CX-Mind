@@ -1,18 +1,21 @@
-<div align="center">
+<div style="display: flex; align-items: center; justify-content: center; gap: 20px; text-align: left;">
   <img src="logo.png" alt="logo" height="100">
-  <h1 style="font-size: 32px; font-weight: bold;">CX-Mind: A Pioneering Multimodal Large Language Model for Interleaved Reasoning in Chest X-ray via Curriculum-Guided Reinforcement Learning</h1>
 
-  <br>
+  <div>
+    <h1 style="font-size: 28px; font-weight: bold; margin: 0;">
+      CX-Mind: A Pioneering Multimodal Large Language Model for Interleaved Reasoning in Chest X-ray via Curriculum-Guided Reinforcement Learning
+    </h1>
 
-  <a href="https://arxiv.org/abs/2508.03733">
-    <img src="https://img.shields.io/badge/ArXiv-CXMind-brown?logo=arxiv" alt="Paper">
-  </a>
-  <a href="https://huggingface.co/SII-JasperLi77/CX-Mind">
-    <img src="https://img.shields.io/badge/🤗 huggingface-Model-purple" alt="checkpoint">
-  </a>
+    <br>
+
+    <a href="https://arxiv.org/abs/2508.03733">
+      <img src="https://img.shields.io/badge/ArXiv-CXMind-brown?logo=arxiv" alt="Paper">
+    </a>
+    <a href="https://huggingface.co/SII-JasperLi77/CX-Mind">
+      <img src="https://img.shields.io/badge/🤗 huggingface-Model-purple" alt="checkpoint">
+    </a>
+  </div>
 </div>
-
-*\* Logo inspired by oracle bone character "eye".*
 
 ---
 
@@ -132,9 +135,9 @@ This project is released under the [Apache License 2.0](./LICENSE).
 If you use CX-Mind in your research, please cite the accompanying paper:
 
 ```bibtex
-@article{li2025cxmind,
-  title={CX-Mind: Curriculum-Guided Reinforcement Learning for Interleaved Reasoning in Chest X-ray Analysis},
-  author={Li, Jasper and et al.},
+@article{li2025cx,
+  title={CX-Mind: A Pioneering Multimodal Large Language Model for Interleaved Reasoning in Chest X-ray via Curriculum-Guided Reinforcement Learning},
+  author={Li, Wenjie and Zhang, Yujie and Sun, Haoran and Li, Yueqi and Zhang, Fanrui and Xu, Mengzhe and Clausich, Victoria Borja and Mellin, Sade and Yang, Renhao and Wang, Chenrun and others},
   journal={arXiv preprint arXiv:2508.03733},
   year={2025}
 }
